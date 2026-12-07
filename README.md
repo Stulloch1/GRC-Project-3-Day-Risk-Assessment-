@@ -27,8 +27,6 @@ A simulated Governance, Risk, and Compliance (GRC) risk assessment for a fiction
 11. [Limitations and Next Steps](#limitations-and-next-steps)
 12. [Skills Demonstrated](#skills-demonstrated)
 13. [What I Learned](#what-i-learned)
-14. [Interview Talking Points](#how-i-would-explain-this-project-in-an-interview)
-15. [Repository Structure](#repository-structure)
 
 ---
 

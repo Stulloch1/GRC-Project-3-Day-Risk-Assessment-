@@ -270,18 +270,7 @@ GRC is not just about identifying cybersecurity problems. It is about understand
 ---
 
 
-## Repository Structure
 
-```
-riverside-health-grc-risk-assessment/
-├── README.md
-├── LICENSE
-├── docs/
-│   ├── 01-asset-inventory.md
-│   └── 02-interview-and-risk-statements.md
-└── risk-register/
-    └── risk-register.csv
-```
 
 ## Deliverables
 
